@@ -25,7 +25,7 @@ export default function Home() {
       <div className="mainContent">
         <div className={styles.container}>
           <h1>
-            saqib:$ <span className={styles.help}>type help to start</span>
+            naifr:$ <span className={styles.help}>type help to start</span>
           </h1>
           <Terminal />
           <a

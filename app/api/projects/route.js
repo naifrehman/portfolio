@@ -6,48 +6,29 @@
 export async function GET(request) {
   const projects = [
     {
-      name: "CustomLicenser",
+      name: "ReadWithEase",
       description:
-        "A powerful VS Code extension for adding license headers to your code files. Choose from standard licenses (MIT, GPL v3, Apache 2.0, BSD 3-Clause, ISC, Mozilla Public License) or create custom license templates with auto-insert functionality. Features multi-language support, template variables, and seamless integration with your development workflow.",
-      stack: ["TypeScript", "VS Code Extension API", "JavaScript"],
-      link: "https://github.com/SaqAsh/customlicenser",
-      image: "",
-      largeImage: "",
-      additionalLinks: {
-        marketplace:
-          "https://marketplace.visualstudio.com/items?itemName=saqash-dev.customlicenser",
-      },
-    },
-    {
-      name: "Dropbear Programming Language",
-      description:
-        "A sophisticated Lisp-inspired programming language built from scratch in JavaScript with comprehensive language implementation features. Choose from built-in mathematical operations, string handling, and extensible function system with auto-compilation to JavaScript for universal runtime compatibility. Features advanced lexical analysis with maximal munch tokenization, recursive descent parsing, tree-walking interpretation, and an interactive REPL interface with seamless integration across any JavaScript environment.",
-      stack: ["JavaScript"],
-      link: "https://github.com/SaqAsh/dropbear",
-    },
-    {
-      name: "Brawn",
-      description:
-        "Elevate your fitness journey with the ultimate workout companion! Built using the robust MERN stack, our app combines a powerful Dashboard and Analytics to track your progress with an AI driven ChatGPT powered chatbot that offers personalized workout advice, curated routines, and tailored exercises just for you. Stay motivated, informed, and in control of your fitness goals—all in one seamless experience.",
-      stack: ["MongoDB", "Express.js", "React.js", "Node.js"],
-      link: "https://github.com/ArnabSarker2004/Brawn",
+        "A fullstack application that helps those with dyslexia improve their reading skills. AI model generates a summary of text and through microphone input, the app evaluates the user's reading speed and accurary, providing feedback to help them improve. ",
+      stack: ["React", "OpenAI API", "PostgreSQL Supabase", "Supabase Auth"],
+      link: "https://github.com/naifrehman/readwithease",
       image: "",
       largeImage: "",
     },
     {
-      name: "Interviewly.ai",
+      name: "SportSync - Software Management Application built for Coaches, Student-Athletes, and in hopes to improve student engagement with school games",
       description:
-        "Your ultimate AI assistant for job interview preparation! Powered by ChatGPT's Whisper API, it seamlessly converts your voice into actionable insights, analyzing every detail to provide tailored feedback. Get the confidence and guidance you need to ace your interview and land your dream job!",
-      stack: ["Next.js, ChatGPT Whisper API"],
-      link: "https://github.com/SaqAsh/Interviewly.ai",
+        "SportSync is a software management application designed to enhance the experience of coaches, student-athletes, and fans. It provides a platform for coaches to manage their teams, communicate with players, and track performance. Student-athletes can access schedules, training resources, and connect with their teammates. The app also aims to improve student engagement with school games by providing real-time updates, scores, and interactive features for fans.",
+      stack: ["Qt C++ UI", "Crow C++ Backend", "PostgreSQL"],
+      link: "https://github.com/naifrehman/SportSync",
       image: "",
       largeImage: "",
     },
     {
-      name: "Sort Spectre",
-      description: "A sorting algorithm visualizer",
-      stack: ["Python"],
-      link: "https://github.com/SaqAsh/SortSpectre",
+      name: "Walking vs Running Classifier",
+      description:
+          "Built and collaborated with 3+ other students to gather walking and running data from accelerometer and gyroscope sensors on a smartphone. The data was then used to train a machine learning model to classify whether the user is walking or running based on the sensor data. The model was deployed on a mobile application that can be used to track the user's activity.",
+      stack: ["Python", "Numpy", "Pandas", "PyQt5", "Logistic Regression"],
+      link: "https://github.com/naifrehman/Walking-vs-Running-Classifier",
       image: "",
       largeImage: "",
     },

@@ -7,18 +7,18 @@ export async function GET(request) {
 	const contactMediums = [
 		{
 			medium: "github",
-			username: "SaqAsh",
-			link: "https://github.com/SaqAsh",
+			username: "naifrehman",
+			link: "https://github.com/naifrehman",
 		},
 		{
 			medium: "email",
-			username: "s5ashraf@uwaterloo.ca",
-			link: "mailto:s5ashraf@uwaterloo.ca",
+			username: "23kh45@queensu.ca",
+			link: "mailto:23kh45@queensu.ca",
 		},
 		{
 			medium: "linkedin",
-			username: "saqib5ashraf",
-			link: "https://www.linkedin.com/in/saqib5ashraf/",
+			username: "nrehman19",
+			link: "https://www.linkedin.com/in/nrehman19/",
 		},
 	];
 

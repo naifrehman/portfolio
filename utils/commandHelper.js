@@ -56,7 +56,7 @@ const COMMANDS = [
 const getProjects = async () => {
   const projects = await (await fetch("/api/projects")).json();
   const projectHTML =
-    `<h3>My Projects (You can scroll)</h3>` +
+    `<h3>My Projects (Scroll for more)</h3>` +
     projects
       .map(
         (project) => `<div class="command">
@@ -70,7 +70,7 @@ const getProjects = async () => {
   return (
     projectHTML +
     `        <br/>
-        <p>Stay tuned for more exciting projects! I've shifted my focus towards lower-level programming languages and systems programming. I'm currently working on building smaller compilers, exploring assembly language programming, and diving deep into Rust and Zig. Additionally, I'm dabbling in ASIC design to understand hardware at the most fundamental level.</p>`
+        <div class="command">For more, visit my <a href="https://github.com/naifrehman" target="_blank">Github</a> profile.</div>`
   );
 };
 
@@ -101,35 +101,31 @@ export const CONTENTS = {
       <div class="command">Type one of the above to view. For eg. <span style="color: var(--secondary)">about</span></div>`,
 
   about: () =>
-    `Hello! I'm Saqib, a passionate engineer with a knack for problem-solving. While I am still young at ${getAge(
-      "September 26, 2005"
-    )} years old, I also love hitting the soccer field whenever I get the chance.`,
+    `Hello! I'm Naif r, a passionate engineering student with keen interest in developing scalable software systems and exploring low-level programming. I enjoy working on problems that challenge me and help push my outside my comfort zone. I hope to contribute to the world of tech and make a positive impact on society.`,
 
   education: () =>
-    `I am a second year Computer engineering student at <a href="https://uwaterloo.ca/content/home" target="_blank">University of Waterloo</a>.`,
+    `I am a second year Computer engineering student at <a href="https://www.queensu.ca/" target="_blank">Queen's University</a>.`,
 
   skills: () => `
-    As a Computer Engineering student, I have extensive experience in low-level programming and hardware interfacing:<br />
-    <div class="skill"><b>Systems Languages</b>: C++, C, Rust, Zig, Assembly (x86, RISC-V)<br /></div>
+    As a Computer Engineering student, I have good amount of exposure in low-level programming and hardware interfacing:<br />
+    <div class="skill"><b>Systems Languages</b>:C++/C, Assembly (Nios-II, RISC-V)<br /></div>
     <div class="skill"><b>Hardware Description</b>: VHDL, Verilog<br /></div>
-    <div class="skill"><b>Real-time Systems</b>: FreeRTOS, STM32 HAL, CMSIS, Multithreading, Concurrency, Thread synchronization<br /></div>
-    <div class="skill"><b>Communication Protocols</b>: SPI, I2C, UART, CAN, TCP/IP, HTTP/HTTPS<br /></div>
-    <div class="skill"><b>Performance & Optimization</b>: Memory management, Cache optimization, Profiling, Performance tuning<br /></div>
-    <div class="skill"><b>Embedded Tools</b>: Oscilloscopes, Logic Analyzers, Multimeters, Debuggers<br /></div>
+    <div class="skill"><b>Operating Systems</b>: Processes & Threads, Linux, Virtual Machines, Multithreading, Concurrency, Thread synchronization<br /></div>
+    <div class="skill"><b>/Electronics/Embedded Tools</b>: Oscilloscopes, Logic Analyzers, Multimeters, Soldering, Function Generators<br /></div>
     <br />
-    In web development, I work with modern technologies and cloud platforms:<br />
-    <div class="skill"><b>Core Languages</b>: JavaScript, TypeScript, Python, Java, C#<br /></div>
-    <div class="skill"><b>Backend Frameworks</b>: Node.js, Express, Spring Boot, .NET Core, Ruby on Rails<br /></div>
-    <div class="skill"><b>Frontend Frameworks</b>: React, NextJS, Angular, Vite, Storybook<br /></div>
-    <div class="skill"><b>Databases</b>: MongoDB, PostgreSQL, MySQL, SQLite, Redis, GraphQL<br /></div>
-    <div class="skill"><b>Cloud & DevOps</b>: AWS (EC2, S3, Lambda, RDS), Docker, Kubernetes, CI/CD<br /></div>
+    In software development, I work with modern technologies and cloud platforms:<br />
+    <div class="skill"><b>Core Languages</b>: JavaScript, TypeScript, Python, Java, C and learning C++ and Ruby<br /></div>
+    <div class="skill"><b>Backend Frameworks</b>: Node.js, Express, FastAPI, Crow<br /></div>
+    <div class="skill"><b>Frontend Frameworks</b>: React, Vite<br /></div>
+    <div class="skill"><b>Databases</b>: PostgreSQL, MySQL, SQLite, Redis<br /></div>
+    <div class="skill"><b>Cloud & DevOps</b>: AWS (S3), Learning .... Docker, Kubernetes, CI/CD<br /></div>
     <div class="skill"><b>Web Servers & Performance</b>: Nginx, Apache, Load balancing, Caching strategies, CDN<br /></div>
   `,
   projects: getProjects,
   contact: getContacts,
 
   resume: () => {
-    window.open("https://saqash.github.io/resume/", "_blank");
+    window.open("", "_blank");
     return "";
   },
   error: (input) =>
